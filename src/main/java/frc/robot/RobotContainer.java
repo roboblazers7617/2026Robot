@@ -19,9 +19,7 @@ import frc.robot.subsystems.intake.IntakeShoulder;
 import frc.robot.superstructure.ShooterSim;
 import frc.robot.superstructure.ShooterSuperstructure;
 import frc.robot.superstructure.ShooterSuperstructureDebug;
-import frc.robot.superstructure.ShooterValues;
 import frc.robot.superstructure.sources.ShootingSource;
-import frc.robot.superstructure.sources.ShootFromAnywhereSource;
 import frc.robot.superstructure.sources.ShootWhileMoveInterpolatedSource;
 import frc.robot.superstructure.sources.ShootingSourceConstant;
 import frc.robot.superstructure.sources.ShootingSourceIdle;
@@ -60,8 +58,6 @@ import edu.wpi.first.wpilibj2.command.button.CommandXboxController;
 import edu.wpi.first.wpilibj2.command.button.Trigger;
 
 import static edu.wpi.first.units.Units.Seconds;
-
-import java.util.function.Supplier;
 
 /**
  * This class is where the bulk of the robot should be declared. Since
